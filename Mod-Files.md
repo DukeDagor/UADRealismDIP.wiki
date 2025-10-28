@@ -101,5 +101,3 @@ List of modifiable files and what they do.
 # LNG
 
 ### Patching
-
-### TaF Entries
