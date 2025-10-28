@@ -4,13 +4,7 @@
 
 List of modifiable files and what they do.
 
-(BASE) = Base game file, see Resources for more info
-
-(TAF) = New file introduced by TaF
-
 # CSV
-
-## New
 
 ### accuraciesEx.csv
 
@@ -21,8 +15,6 @@ List of modifiable files and what they do.
 ### genarmordata.csv
 
 ### mounts.csv
-
-## Base-Game
 
 ### accuracies.csv
 
@@ -102,12 +94,12 @@ List of modifiable files and what they do.
 
 ### technologies.csv
 
-### tooltips.csv (NO USE)
+### tooltips.csv (DO NOT USE)
 
 ### torpedoTubes.csv
 
-## LNG
+# LNG
 
-### New
+### Patching
 
-### Base Game
+### TaF Entries
