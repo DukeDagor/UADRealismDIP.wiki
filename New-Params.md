@@ -183,15 +183,13 @@ A rudimentary fix for the game freeze. A better fix was found by Crux10086. I'm 
 ### Retirement Event
 
 Replaces the old behavior of ending the game once you pass 1940.
-
--`taf_campaign_end_retirement_promt_every_x_months`: Ask the player if they want to retire every x number of turns/months. Recommended that it be a divisor or divisable by 12 (ex: 6, 12, 24, 60. Not: 5, 21, 43).
--`taf_campaign_end_retirement_date`: The first year to ask the player if they want to retire. Separate from the `campaign_max_year` param.
+- `taf_campaign_end_retirement_promt_every_x_months`: Ask the player if they want to retire every x number of turns/months. Recommended that it be a divisor or divisable by 12 (ex: 6, 12, 24, 60. Not: 5, 21, 43).
+- `taf_campaign_end_retirement_date`: The first year to ask the player if they want to retire. Separate from the `campaign_max_year` param.
 
 ### Map overriding
 
 TaF required additional internal logic to override map features.
-
--`taf_override_map`: Enable overrides for `ports.csv`, `provinces.csv`, `areas.csv`, and `canals.csv`.
+- `taf_override_map`: Enable overrides for `ports.csv`, `provinces.csv`, `areas.csv`, and `canals.csv`.
 
 ### Improved Alliance Mechanics
 
