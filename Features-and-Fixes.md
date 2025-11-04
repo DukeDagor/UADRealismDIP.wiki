@@ -15,7 +15,7 @@ When refitting a ship, guns and torpedo launchers will be kept at their original
 ### Barbettes mount freely
 Barbettes can be placed freely on the deck (like guns) rather than being snapped to the centerline or to mount points.
 
-### Submarine rnage fix
+### Submarine range fix
 Submarines can now travel across the map border normally rather than their operational range calculations breaking at the map border in the middle of the Pacific.
 
 ### Typo fixes for RandParts
