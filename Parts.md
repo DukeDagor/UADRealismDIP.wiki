@@ -13,10 +13,10 @@ Provides the internal id for every part in the game. All parts must have a uniqu
 By default, all parts are enabled. However, if a zero is put in this column, the respective part will be disabled and will not appear in game.
 
 ### type
-Defines which of the groups listed above that the part will fall under
+Defines which of the groups listed above that the part will fall under.
 
 ### nameUi
-This is the name that the player will see in game when selecting the part
+This is the name that the player will see in game when selecting the part.
 
 ### order
 Defines the UI order of parts. Parts are ordered as they are in the file by default, so this column isn't necessary to change.
@@ -28,7 +28,7 @@ Cost of the part. Should be -1 for hulls, torpedoes, and guns, but all other par
 The tonnage taken up by the part. Should be -1 for hulls, torpedoes, and guns, but all other parts will use an actual value.
 
 ### costMod
-Used for calculating the base cost of the hull. Multiplies the hull's base cost (not found in this file) by the specified amount
+Used for calculating the base cost of the hull. Multiplies the hull's base cost (not found in this file) by the specified amount.
 
 ### crew
 How many crewmembers the part will add to the ship.
@@ -40,10 +40,10 @@ The model used to represent the part. A list of all models can be found on the G
 The scale multiplier applied to the model. At the time of writing, this multiplier is applied to all 3 dimensions of the model, although that may not be the case in the future.
 
 ### group
-Defines whether a gun counts as a centerline gun or a side gun
+Defines whether a gun counts as a centerline gun or a side gun.
 
 ### mountPoints
-Defines which types of mounting points in mounts.csv that the part is able to use
+Defines which types of mounting points in mounts.csv that the part is able to use.
 
 ### countries
 Specifies which countries a part can be used by. An empty cell means it is useable by all countries.
@@ -55,10 +55,10 @@ Applies various parameters to a part, such as the type of ship or hull specific 
 Defines the stats that each part possesses.
 
 ### caliber
-Defines the caliber of all guns in millimeters
+Defines the caliber of all guns in millimeters.
 
 ### #caliberInch
-Defines the caliber of all guns in inches
+Defines the caliber of all guns in inches. This is a comment column, so changing it is not necessary.
 
 ### barrels
 Defines how many barrels each gun possesses.
