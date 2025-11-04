@@ -56,7 +56,7 @@ Defines various parameters relating to specific parts of the game
 Defines each type of placeable part and their description
 ### [partModels.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Mod-Files/partmodels)
 Specifies the model used for all guns per-country and per-mark, as well as torpedoes per-mark
-### [parts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Mod-Files/parts)
+### [parts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Parts)
 Defines the name, model, stats, and other parameters for every placeable part in the ship designer
 ### [penetration.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Mod-Files/penetration)
 Defines the raw penetration stats of every gun, for both belt and deck armor
