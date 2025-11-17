@@ -14,7 +14,7 @@ Defines the parameters of any new flag added to the game
 Defines the use of any new sprite added to the game
 ### genarmordata.csv
 Provides basic armor rules for AI shipbuilding
-### [mounts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Mod-Files/mounts)
+### [mounts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Mounts)
 Modifies mounting point data for each part
 ### accuracies.csv
 Provides the values for various accuracy modifiers 
