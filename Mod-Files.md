@@ -54,7 +54,7 @@ Defines the parameters of each mission in the Naval Academy section
 Defines various parameters relating to specific parts of the game
 ### partCatagories.csv
 Defines each type of placeable part and their description
-### [partModels.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Mod-Files/partmodels)
+### [partModels.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/PartModels)
 Specifies the model used for all guns per-country and per-mark, as well as torpedoes per-mark
 ### [parts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Parts)
 Defines the name, model, stats, and other parameters for every placeable part in the ship designer
