@@ -15,15 +15,16 @@ Determines if a model is activated (1) or deactivated (0). All models are set to
 Comment column, not necessary to change. Shows gun caliber in millimeters.
 
 ### subName
-Sub-name for each gun.
+Sub-name for each gun. Must match one of the gun entries in parts.csv.
 
 ### countries
-Specifies which countries a gun model applies to. If left blank, the default models will be used.
+Specifies which countries a gun model applies to. If left blank, it will be considered the default model for that gun type.
 
 ### shipTypes
 Specifies which ship types a gun model applies to. If left blank, it will be used for all ship types.
 
 ## Model-Specific columns (columns G to AE)
+Note: if one set of these columns are left blank, the default gun model is used instead.
 ### model_N
 Defines the model used for a gun, with N representing the mark of the gun. Gun marks go from 1 to 5.
 
