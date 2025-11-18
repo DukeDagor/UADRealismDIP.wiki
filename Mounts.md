@@ -13,7 +13,7 @@ Carries the information for a mounting point. The numbers here should not be cha
 Determines whether a mounting point is active (1) or inactive (0). All mounts are set to 1 be default.
 
 ### Part ID
-Specifies which part model the mount applies to.
+Specifies the part hierarchy path of the mount. Defines which part model the mount will apply to.
 
 ### Mount Rotation
 Specifies what angle an object will be facing when mounted.
@@ -52,9 +52,11 @@ Determines how many degrees to the right that a gun can turn while still being a
 Unsure.
 
 ### Rotate Same?
-Determines if both sides of a side mount will rotate together. 1 = true, 0 = false.
+Unsure.
 
 ## Tips for Creating Mounts
-An easy way to find the location of a mount is to open the model of the part in Blender. When using local coordinates in Blender, the x, y, and z coordinates will match the ones used in the position column. 
+* An easy way to find the location of a mount is to open the model of the part in Blender. When using local coordinates in Blender, the x, y, and z coordinates will match the ones used in the position column. 
 
-Meshes for Blender can be found [here](https://github.com/DukeDagor/UAD_Assets/tree/main/meshes). To use the file in Blender, open a new file, go to File -> Import -> Wavefront(.obj) and select the mesh you want to view. Note that the name of a mesh does not necessarily match the name used in the Part ID column.
+* Meshes for Blender can be found [here](https://github.com/DukeDagor/UAD_Assets/tree/main/meshes). To use the file in Blender, open a new file, go to File -> Import -> Wavefront(.obj) and select the mesh you want to view. Note that the name of a mesh does not necessarily match the name used in the Part ID column.
+
+* If `taf_hot_reload` is set to 1 in params.csv, pressing the F9 key will cause mounts.csv to be reloaded and any changes made to the file will be instantly applied. This works everywhere except for the campaign designer, you will need to exit the designer, hot reload with F9, and re-enter the campaign designer in order for it to work properly there. The file cannot be open while this is happening, or it will fail. 
