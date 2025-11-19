@@ -76,7 +76,7 @@ Specifies the initial relations of each country at each campaign start date
 Specifies which sea zones are adjacent to each other in campaign
 ### shipNames.csv
 Lists the possible names of each ship type for each country
-### [shipTypes.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Mod-Files/shiptypes)
+### [shipTypes.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/ShipTypes)
 Defines each type of ship, as well as various parameters for each one
 ### statEffects.csv
 Provides names for each of the modifiers changed by the stats in stats.csv
