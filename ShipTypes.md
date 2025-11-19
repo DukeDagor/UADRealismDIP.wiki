@@ -44,10 +44,40 @@ The ratio of maximum gun range where the shipType will start shooting at the ene
 Specifies whether a shipType is controlled by the AI or by the player in a battle.
 
 ### shapeExpTonnage
-An exponent applied to the shipType's tonnage. Used for calculating engine horsepower. The horsepower formula can be found at the bottom of the shipTypes.csv file.
+An exponent applied to the shipType's tonnage for engine horsepower calculation. The horsepower formula can be found at the bottom of the shipTypes.csv file.
 
 ### shapeExpSpeed
-An exponent applied to the shipType's top speed. Used for calculating engine horsepower.
+An exponent applied to the shipType's top speed for engine horsepower calculation. The horsepower formula can be found at the bottom of the shipTypes.csv file.
 
 ### shapeMult
-Variable applied during engine horsepower calculation.
+Variable applied during engine horsepower calculation. The horsepower formula can be found at the bottom of the shipTypes.csv file.
+
+### engineWeightMod
+The multiplier for the shipType's engine weight.
+
+### mainFrom
+The smallest allowed caliber of main gun for a shipType, measured in inches.
+
+### mainTo
+The largest allowed caliber of main gun for a shipType, measured in inches.
+
+### secFrom
+The smallest allowed caliber of secondary gun for a shipType, measured in inches.
+
+### secTo
+The largest allowed caliber of secondary gun for a shipType, measured in inches.
+
+### power_projection
+Unsure. Possibly determines how much a shipType contributes to power projection in a sea zone during the campaign.
+
+### raidingPower
+Unsure. Possibly determines the ability of a shipType to inflict passive transport losses to an enemy in the campaign.
+
+### escortPower
+Unsure. Possibly determines the ability of a shipType to protect transports from passive losses in the campaign.
+
+### requirements
+Specifies the parts that must be placed on a shipType for it to be considered valid, as well as how many of each are needed.
+
+### param
+Additional parameters for each shipType. Mostly used for helping with AI shipbuilding.
