@@ -90,7 +90,7 @@ Defines the name and function of all modifiers seen in the parameters column of 
 Specifies the names of each group of techTypes
 ### techTypes.csv
 Specifies the names of each group of technologies, as well as their techGroup
-### [technologies.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Mod-Files/technologies)
+### [technologies.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Technologies)
 Specifies the name, unlock date, and effects of each unlockable technology in the campaign
 ### tooltips.csv (DO NOT USE)
 Defines the text associated with each tooltip
