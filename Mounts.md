@@ -6,52 +6,52 @@ The mounts.csv file holds the information for all mounting points on every part 
 
 ## Explanation of all columns in file (left to right)
 
-### Index
+### @index
 Carries the information for a mounting point. The numbers here should not be changed, and any new mounts should be given an index of -1.
 
-### Enabled
+### enabled
 Determines whether a mounting point is active (1) or inactive (0). All mounts are set to 1 be default.
 
-### Part ID
+### parent
 Specifies the part hierarchy path of the mount. Defines which part model the mount will apply to.
 
-### Mount Rotation
+### rotation
 Specifies what angle an object will be facing when mounted.
 
-### Position
+### position
 Specifies the 3D location of a mount, given by coordinates (x, y, z). x is the left/right location, with positive being the left of center and negative being right of center when looking straight at the front of the model. y is the vertical location, with positive being up and negative being down. z is the fore/aft location, with positive being closer to the front and negative being closer to the back of the model.
 
-### Mount Position Type
+### mount_pos_type
 Determines whether a mount is a center mount, a side mount, or any. Any is the default setting.
 
-### Valid Part Types
+### accepts
 Specifies what part types a mount is used for. A list of all valid parts can be found at the top of the file.
 
-### Min Caliber
+### caliber_min
 The smallest gun caliber (in inches) that can be placed on a mount. A value of zero means that any caliber of gun can be placed.
 
-### Max Caliber
+### caliber_max
 The largest gun caliber (in inches) that can be placed on a mount. A value of zero means that any caliber of gun can be placed.
 
-### Min Barrel#
+### barrels_min
 The minimum amount of barrels a gun turret must have to be able to be mounted. A value of zero means that all turret types can be placed there.
 
-### Max Barrel#
+### barrels_max
 The maximum amount of barrels a gun turret must have to be able to be mounted. A value of zero means that all turret types can be placed there.
 
-### Collision Check
+### collision
 Specifies which collision checks a mounting point will make. A list of all possible collision checks can be found at the top of the file.
 
-### Left Fire Angle Override
+### angle_left
 Determines how many degrees to the left that a gun can turn while still being able to fire.
 
-### Right Fire Angle Override
+### angle_right
 Determines how many degrees to the right that a gun can turn while still being able to fire.
 
-### Orient Fire Arc?
+### orientation
 Unsure.
 
-### Rotate Same?
+### rotate_same
 Unsure.
 
 ## Tips for Creating Mounts
