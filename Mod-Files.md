@@ -41,7 +41,7 @@ Specifies the modifiers applied to a ship from crew training
 Specifies the outcome of each event in the campaign
 ### governmentMod.csv
 Specifies the various modifiers that each government type provides
-### guns.csv
+### [guns.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Guns)
 Provides all gun stats except raw penetration
 ### help.csv
 Defines the text loaded in each part of the help section
