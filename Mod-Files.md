@@ -4,8 +4,8 @@
 
 List of modifiable files and what they do.
 
-# CSV
-
+# CSV Files
+## New .csv files
 ### accuraciesEx.csv
 Provides the values for various accuracy modifiers 
 ### flags.csv
@@ -16,6 +16,7 @@ Defines the use of any new sprite added to the game
 Provides basic armor rules for AI shipbuilding
 ### [mounts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Mounts)
 Modifies mounting point data for each part
+## Vanilla .csv files
 ### accuracies.csv
 Provides the values for various accuracy modifiers 
 ### aiAdmirals.csv
@@ -30,10 +31,10 @@ Defines the parameters of the various battles generated in the campaign
 Defines the parameters of the various battles generated in the campaign
 ### canals.csv
 Defines the names, locations, and unlock dates for all the canals/straits in the campaign
-### components.csv
-Provides name and description data for every component, and specifies weighting of each for AI shipbuilding
 ### [compTypes.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/CompTypes)
 Specifies the components that a ship type can use
+### components.csv
+Provides name and description data for every component, and specifies weighting of each for AI shipbuilding
 ### crewTrainingLevels.csv
 Specifies the modifiers applied to a ship from crew training
 ### events.csv
