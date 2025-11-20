@@ -52,7 +52,7 @@ Specifies which countries a part can be used by. An empty cell means it is useab
 Applies various parameters to a part, such as the type of ship or hull specific rules for AI shipbuilding. This column is also used for pairing parts onto a hull, where the part will look for specific parameters and only be available on ships who have them.
 
 ### stats
-Defines the stats that each part possesses.
+Defines the stats that each part possesses. A list of all stats can be found in the stats.csv file.
 
 ### caliber
 Defines the caliber of all guns in millimeters.
