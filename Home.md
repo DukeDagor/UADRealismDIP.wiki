@@ -10,10 +10,20 @@ Information about the mod and the base game will be compiled here. If you have a
 
 ### [Full Change Log](https://github.com/DukeDagor/UADRealismDIP/wiki/Full-Change-Log)
 
+List of all changes made to TAF.
+
 ### [New Params List](https://github.com/DukeDagor/UADRealismDIP/wiki/New-Params)
+
+List of new params added to `params.csv`.
 
 ### [General Feature List](https://github.com/DukeDagor/UADRealismDIP/wiki/Features-and-Fixes) **(WIP)**
 
+List of new features not included in the New Params List.
+
 ### [Mod File List](https://github.com/DukeDagor/UADRealismDIP/wiki/Mod-Files) **(WIP)**
 
+List of mod files.
+
 ### [Resources/Assets](https://github.com/DukeDagor/UADRealismDIP/wiki/Resources)
+
+Ripped assets from the game's resource bundle.
