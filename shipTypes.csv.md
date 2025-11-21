@@ -11,7 +11,7 @@ The abbreviation used as a shorthand for each shipType. They will always be capi
 The full name of each shipType.
 
 ### similar
-Defines 'similar' shipTypes, which share names with each other.
+Defines other shipTypes that serve a similar role as this one .
 
 ### power
 The relative power of a shipType. Used for various estimations in game.
