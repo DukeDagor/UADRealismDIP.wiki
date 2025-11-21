@@ -14,7 +14,7 @@ Defines the parameters of any new flag added to the game
 Defines the use of any new sprite added to the game
 ### genarmordata.csv
 Provides basic armor rules for AI shipbuilding
-### [mounts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Mounts)
+### [mounts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/mounts.csv)
 Modifies mounting point data for each part
 ## Vanilla .csv files
 ### accuracies.csv
@@ -31,7 +31,7 @@ Defines the parameters of the various battles generated in the campaign
 Defines the parameters of the various battles generated in the campaign
 ### canals.csv
 Defines the names, locations, and unlock dates for all the canals/straits in the campaign
-### [compTypes.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/CompTypes)
+### [compTypes.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/compTypes.csv)
 Specifies the components that a ship type can use
 ### components.csv
 Provides name and description data for every component, and specifies weighting of each for AI shipbuilding
@@ -41,7 +41,7 @@ Specifies the modifiers applied to a ship from crew training
 Specifies the outcome of each event in the campaign
 ### governmentMod.csv
 Specifies the various modifiers that each government type provides
-### [guns.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Guns)
+### [guns.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/guns.csv)
 Provides all gun stats except raw penetration
 ### help.csv
 Defines the text loaded in each part of the help section
@@ -55,11 +55,11 @@ Defines the parameters of each mission in the Naval Academy section
 Defines various parameters relating to specific parts of the game
 ### partCatagories.csv
 Defines each type of placeable part and their description
-### [partModels.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/PartModels)
+### [partModels.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/partModels.csv)
 Specifies the model used for all guns per-country and per-mark, as well as torpedoes per-mark
-### [parts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Parts)
+### [parts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/parts.csv)
 Defines the name, model, stats, and other parameters for every placeable part in the ship designer
-### [penetration.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Penetration)
+### [penetration.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/penetration.csv)
 Defines the raw penetration stats of every gun, for both belt and deck armor
 ### players.csv
 Defines the name, type, colour, and other parameters for every country in the campaign
@@ -77,7 +77,7 @@ Specifies the initial relations of each country at each campaign start date
 Specifies which sea zones are adjacent to each other in campaign
 ### shipNames.csv
 Lists the possible names of each ship type for each country
-### [shipTypes.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/ShipTypes)
+### [shipTypes.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/shipTypes.csv)
 Defines each type of ship, as well as various parameters for each one
 ### statEffects.csv
 Provides names for each of the modifiers changed by the stats in stats.csv
@@ -91,7 +91,7 @@ Defines the name and function of all modifiers seen in the parameters column of 
 Specifies the names of each group of techTypes
 ### techTypes.csv
 Specifies the names of each group of technologies, as well as their techGroup
-### [technologies.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/Technologies)
+### [technologies.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/technologies.csv)
 Specifies the name, unlock date, and effects of each unlockable technology in the campaign
 ### tooltips.csv (DO NOT USE)
 Defines the text associated with each tooltip
