@@ -5,7 +5,7 @@ Technologies.csv contains the data for all of the unlockable research in the cam
 ## Explanation of all columns in file (left to right)
 
 ### @name
-The internal name for a technology. Pulls data from the .lng file.
+The internal name for a technology.
 
 ### type
 Specifies the techType that a technology belongs to.
@@ -32,7 +32,7 @@ Specifies what is gained when the technology has finished being researched. Any 
 Specifies the component that is unlocked from a technology. If a component is unlocked by a technology, the data in the 'effect' column is used to define the stats of the component.
 
 ### #todo
-Comment column, does nothing as of now.
+Comment column, does nothing.
 
 ### desc
 The description that is shown when a technology unlocks. Pulls data from the .lng file.
