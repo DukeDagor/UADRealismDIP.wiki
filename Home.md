@@ -24,6 +24,10 @@ List of new features not included in the New Params List.
 
 List of mod files.
 
+### [Modding Tools](https://github.com/DukeDagor/UADRealismDIP/wiki/Modding-Tools) **(WIP)**
+
+Various TAF features that help with modding.
+
 ### [Resources/Assets](https://github.com/DukeDagor/UADRealismDIP/wiki/Resources)
 
 Ripped assets from the game's resource bundle.
