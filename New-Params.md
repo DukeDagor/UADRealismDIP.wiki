@@ -229,3 +229,9 @@ More changes to torpedoes to come. Note that for these params, the value is conv
 
 Many computers can handle additional time acceleration in battle. Especially useful in pre-deadnought era.
 - `taf_disable_battle_simulation_speed_restrictions`: Disables the simulation speed restrictions in battle. Speed is still reduced when approaching close to an enemy ship, but can be increased again afterwords.
+
+### Deck Hits
+
+Thanks to Crux10086, TAF now restores deck hits. Previously, deck hits had a fixed hit chance, roughly equal to belt hit chance. Deck hit chance now varies with distance and gun mark. See the [Desmos Deck Hit Ratio Calculator](https://www.desmos.com/calculator/f5moibhemz) for the specifics.
+- `taf_shell_deck_hit_percent_min`: The minimum deck area percent. 0 means no deck area, 1 means the normal (base game) deck area.
+- `taf_shell_deck_hit_percent_max`: The maximum deck area percent. 0 means no deck area, 1 means the normal (base game) deck area.
