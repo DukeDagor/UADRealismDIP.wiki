@@ -83,7 +83,7 @@ Lists the possible names of each ship type for each country
 Defines each type of ship, as well as various parameters for each one
 ### statEffects.csv
 Provides names for each of the modifiers changed by the stats in stats.csv
-### stats.csv
+### [stats.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/stats.csv)
 Defines the names, modifiers, and associated parts for each stat in the ship designer
 ### submarines.csv
 Defines names, construction times, and stats for submarines
