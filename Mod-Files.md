@@ -33,7 +33,7 @@ Defines the parameters of the various battles generated in the campaign
 Defines the names, locations, and unlock dates for all the canals/straits in the campaign
 ### [compTypes.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/compTypes.csv)
 Specifies the components that a ship type can use
-### components.csv
+### [components.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/components.csv)
 Provides name and description data for every component, and specifies weighting of each for AI shipbuilding
 ### crewTrainingLevels.csv
 Specifies the modifiers applied to a ship from crew training
