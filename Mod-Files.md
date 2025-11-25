@@ -10,12 +10,14 @@ List of modifiable files and what they do.
 Provides the values for various accuracy modifiers 
 ### flags.csv
 Defines the parameters of any new flag added to the game
-### sprites.csv
-Defines the use of any new sprite added to the game
 ### genarmordata.csv
 Provides basic armor rules for AI shipbuilding
 ### [mounts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/mounts.csv)
 Modifies mounting point data for each part
+### predefinedDesignsData.csv
+Defines various rules and parameters when using more than one Predefined Designs file
+### sprites.csv
+Defines the use of any new sprite added to the game
 ## Vanilla .csv files
 ### accuracies.csv
 Provides the values for various accuracy modifiers 
