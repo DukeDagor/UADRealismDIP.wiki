@@ -235,3 +235,8 @@ Many computers can handle additional time acceleration in battle. Especially use
 Thanks to Crux10086, TAF now restores deck hits. Previously, deck hits had a fixed hit chance, roughly equal to belt hit chance. Deck hit chance now varies with distance and gun mark. See the [Desmos Deck Hit Ratio Calculator](https://www.desmos.com/calculator/f5moibhemz) for the specifics.
 - `taf_shell_deck_hit_percent_min`: The minimum deck area percent. 0 means no deck area, 1 means the normal (base game) deck area.
 - `taf_shell_deck_hit_percent_max`: The maximum deck area percent. 0 means no deck area, 1 means the normal (base game) deck area.
+
+### Caliber Length Modifier Logic
+
+This replaces the existing `caliber_length_modifier_X` multiplier with direct-designation. This means you can use the actual desired caliber values rather than manipulating an arbitrary multiplier.
+- `taf_guns_direct_assign_caliber_length_modifier`: Set to 1 to enable the new behavior.
