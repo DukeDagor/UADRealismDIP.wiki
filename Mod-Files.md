@@ -73,7 +73,7 @@ Defines the name, location, controller, and other parameters for each province i
 Provides various rules for AI shipbuilding regarding the location and amount of placeable parts
 ### randPartsRefit.csv
 Same as randParts, but for refitting ships
-### relationMatrix.csv
+### [relationMatrix.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/relationMatrix.csv)
 Specifies the initial relations of each country at each campaign start date
 ### routes.csv
 Specifies which sea zones are adjacent to each other in campaign
