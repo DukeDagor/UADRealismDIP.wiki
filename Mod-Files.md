@@ -10,7 +10,7 @@ List of modifiable files and what they do.
 Provides the values for various accuracy modifiers 
 ### flags.csv
 Defines the parameters of any new flag added to the game
-### genarmordata.csv
+### [genarmordata.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/genarmordata.csv)
 Provides basic armor rules for AI shipbuilding
 ### [mounts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/mounts.csv)
 Modifies mounting point data for each part
