@@ -8,6 +8,10 @@ Information about the mod and the base game will be compiled here. If you have a
 
 ## Pages
 
+### [Installation Guide and Troubleshooting](https://github.com/DukeDagor/UADRealismDIP/wiki/TAF-Installation)
+
+A basic guide to installing TAF and troubleshooting any problems.
+
 ### [Full Change Log](https://github.com/DukeDagor/UADRealismDIP/wiki/Full-Change-Log)
 
 List of all changes made to TAF.
