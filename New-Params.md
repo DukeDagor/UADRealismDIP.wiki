@@ -2,7 +2,7 @@
 
 A file populated with all of the param defaults is packed with releases post `TaF v3.20.1`, the following is a more in-depth explanation of the features controlled by these params.
 
-# General
+# Mod Files
 
 ### Hot Reload
 
@@ -21,31 +21,10 @@ Full support:
 
 TAF also supports dumping applicable RandParts. With hot reloading on, go to the constructor and press F10. This will dump all RandParts that fit the current hull into the console. If multiple sets of RandParts can be chosen, based on tech vars, then each set will be dumped.
 
-### Version Text
+### Caliber Length Modifier Logic
 
-If `taf_versiontext` is set, the version text in the lower right corner of the screen will be replaced.
-- 0 is the default and means no change.
-- 1 means append the supplied text (in the str column) to the existing version string.
-- 2 means replace the text part of the version with the text in the str column but keep the base version number.
-- 3 means entirely replace.
-
-### Confirmation Popups
-
-`taf_add_confirmation_popups`: Adds "are you sure?" popups to the following buttons (with more to come):
-- Enter/Exit Constructor
-- Save/Clear/Delete/Clone ship
-- Reset settings
-
-### Preview Controls
-
-Previews are computationally expensive. More optimizations to come.
-- `taf_ship_previews_disable`: Disable ship previews entirely. Speeds up some aspects of the game. Especially useful when generating a predefined designs pack.
-- `taf_part_previews_enable_caching`: Gives a slight boost to performance in the constructor and in battle by caching the generated image.
-
-### Camera Controls
-
-More fixes to camera controls to come.
-- `taf_camera_disable_edge_scroll`: Disable edge scroll in battle and in the dockyard. I honestly don't know why devs keep including edge scroll in games...
+This replaces the existing `caliber_length_modifier_X` multiplier with direct-designation. This means you can use the actual desired caliber values rather than manipulating an arbitrary multiplier.
+- `taf_guns_direct_assign_caliber_length_modifier`: Set to 1 to enable the new behavior.
 
 # Predefined & Shared Designs
 
@@ -80,46 +59,20 @@ This feature was bugged. It caused predefined designs to never be selected if a 
 If you make changes to ships/parts/techs/new nations then you will either need a new predefined designs file (see Predefined Designs page) or disable the option to use predefined designs in the campaign ("Hybrid"/"Pregenerated").
 - `taf_force_no_predef_designs`: Forces "Bespoke" mode for campaign creation.
 
-# Constructor
+# UI Changes
 
-### New Logic
+### Version Text
 
-Mirrored rotation, mirrored part pickup (RMB), force part centering (Ctrl), tower rotation, disabled auto-rotate, auto-rotate key bind (F), rotation increments (G), and many more features.
-- `taf_dockyard_new_logic`: 1 to enable.
+If `taf_versiontext` is set, the version text in the lower right corner of the screen will be replaced.
+- 0 is the default and means no change.
+- 1 means append the supplied text (in the str column) to the existing version string.
+- 2 means replace the text part of the version with the text in the str column but keep the base version number.
+- 3 means entirely replace.
 
-### UI Controls
+### Camera Controls
 
-Controls for removing some UI elements/functions. I have plans to include these in the settings menu.
-- `taf_dockyard_remove_per_design_copy_delete_buttons`: Remove the small copy/delete buttons from the design selector menu in the top left.
-- `taf_dockyard_remove_hotkey_buttons`: Remove the key-bound buttons from the design selector and from the part selector.
-
-### Guns/Torpedo Tubes Ignore-For-Fire-Sector Controls
-
-These control when one weapon can ignore another weapon for fire sector calculations.
-- `taf_large_gun_ignore_small_gun_ratio`: If a large enough gun is placed next to a small enough gun, the large gun will be able to fire over the small gun (ignore it). E.X. With 0.25 ratio, 12" gun will ignore 4" guns and smaller.
-- `taf_large_gun_ignore_torpedo_tubes`: A gun of this size or larger will ignore all torpedo tubes.
-- `taf_torpedo_tubes_ignore_large_gun`: A gun of this size or larger be ignored by all torpedo tubes.
-
-### Mount Controls
-
-These controls are subject to deprecation.
-- `taf_mounts_sticky_disable`: Disable barbette and tower mounts from towers and barbettes. Originally intended to "stick" the superstructure together, but usually just results in frustration. Another system will replace this control.
-- `taf_mounts_hull_disable`: Disable all deck hull mounts. Not very useful. Will be deprecated in a future update.
-- `taf_dockyard_remove_mount_restrictions`: Allow for barbettes of all sizes to be mounted on any ship. Not very useful and messes with the AI's ability to construct ships. Will most likely be deprecated in a future update.
-
-### Caliber Counts
-
-TAF can limit the number of calibers the autodesigner will use for a given battery (main/secondary/tertiary). Note that due to how various parts have different length multipliers, while the caliber may be kept the same, the caliber length may vary between guns. Also note that the game treats casemated guns and turreted guns differently, so a ship may have for example 6.2in secondary turrets but 6.6in casemates. These are the default caliber limits for each battery (main/secondary/tertiary) to use if no limit is specified in the shiptype params or hull params.
-- `taf_shipgen_limit_calibercounts_main`
-- `taf_shipgen_limit_calibercounts_sec`
-- `taf_shipgen_limit_calibercounts_ter`
-
-# Campaign
-
-### Bailout Event
-
-TaF recreates the player Bailout Event. 
-- `taf_bailout_event_number`: Set the event number to reference from `events.csv`. The default should work without changes to the file.
+More fixes to camera controls to come.
+- `taf_camera_disable_edge_scroll`: Disable edge scroll in battle and in the dockyard. I honestly don't know why devs keep including edge scroll in games...
 
 ### Map UI Controls
 
@@ -132,27 +85,83 @@ Special controls for the addition of *many* additional nations.
 - `taf_politics_window_relation_matrix_spacing`: Controls how far each flag is from each other in the relationship matrix.
 - `taf_politics_window_relation_matrix_rotate_flags`: Rotate flags to hang down in the relationship matrix. Roughly doubles the density of the matrix. 
 
+### Confirmation Popups
+
+`taf_add_confirmation_popups`: Adds "are you sure?" popups to the following buttons (with more to come):
+- Enter/Exit Constructor
+- Save/Clear/Delete/Clone ship
+- Reset settings
+
+### Preview Controls
+
+Previews are computationally expensive. More optimizations to come.
+- `taf_ship_previews_disable`: Disable ship previews entirely. Speeds up some aspects of the game. Especially useful when generating a predefined designs pack.
+- `taf_part_previews_enable_caching`: Gives a slight boost to performance in the constructor and in battle by caching the generated image.
+
+### Dockyard UI
+
+Controls for removing some UI elements/functions. I have plans to include these in the settings menu.
+- `taf_dockyard_remove_per_design_copy_delete_buttons`: Remove the small copy/delete buttons from the design selector menu in the top left.
+- `taf_dockyard_remove_hotkey_buttons`: Remove the key-bound buttons from the design selector and from the part selector.
+
+# Constructor
+
+### New Logic
+
+Mirrored rotation, mirrored part pickup (RMB), force part centering (Ctrl), tower rotation, disabled auto-rotate, auto-rotate key bind (F), rotation increments (G), and many more features.
+- `taf_dockyard_new_logic`: 1 to enable.
+
+### Guns/Torpedo Tubes Ignore-For-Fire-Sector Controls
+
+These control when one weapon can ignore another weapon for fire sector calculations.
+- `taf_large_gun_ignore_small_gun_ratio`: If a large enough gun is placed next to a small enough gun, the large gun will be able to fire over the small gun (ignore it). E.X. With 0.25 ratio, 12" gun will ignore 4" guns and smaller.
+- `taf_large_gun_ignore_torpedo_tubes`: A gun of this size or larger will ignore all torpedo tubes.
+- `taf_torpedo_tubes_ignore_large_gun`: A gun of this size or larger be ignored by all torpedo tubes.
+
+### Mount Controls
+
+For more mount controls, see the [mounts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/mounts.csv) wiki page.
+- `taf_mounts_sticky_disable`: Disable barbette and tower mounts from towers and barbettes. Originally intended to "stick" the superstructure together, but usually just results in frustration. Another system will replace this control at some point.
+
+### Ship Generation Tweaks
+
+Set `taf_shipgen_tweaks` to 1 to enable changes to the ship generator. Includes changes to armor controlled by `genarmordata.csv`, limits on caliber counts, improved weight reduction logic, and more.
+
+Set `taf_genarmor_use_defaults` to 1 to use the default genarmordata.csv file found in the TAFData folder.
+
+TAF can limit the number of calibers the autodesigner will use for a given battery (main/secondary/tertiary). Note that due to how various parts have different length multipliers, while the caliber may be kept the same, the caliber length may vary between guns. Also note that the game treats casemated guns and turreted guns differently, so a ship may have for example 6.2in secondary turrets but 6.6in casemates. These are the default caliber limits for each battery (main/secondary/tertiary) to use if no limit is specified in the shiptype params or hull params.
+- `taf_shipgen_limit_calibercounts_main`
+- `taf_shipgen_limit_calibercounts_sec`
+- `taf_shipgen_limit_calibercounts_ter`
+
+# Campaign
+
+### Map overriding
+
+TaF required additional internal logic to override map features.
+- `taf_override_map`: Enable overrides for `ports.csv`, `provinces.csv`, `areas.csv`, and `canals.csv`.
+
+### Improved Alliance Mechanics
+
+When a nation A goes to war against a nation B, all A's allies declare war on B and B's allies immediately, and all B's allies declare war on A and A's allies immediately. If any nation is an ally of both A and B, it breaks its alliance with both and gets neutral relations with both.
+- `taf_alliance_changes`: Set to 1 to enable.
+
 ### Naval Invasion Controls
 
 Changes to many of these functions are planed.
 - `taf_naval_invasion_tweaks`: Enable tweaks to minimum tonnage and new UI.
 - `taf_naval_invasion_minimum_area_tonnage`: Minimum tonnage required in an area for the player. Does not affect the AI.
 
-### Improved Scrap Logic
+### Retirement Event
 
-The AI fleet scrapping behavior is optionally completely replaced. Now the AI will scrap ships based on their scrap score, which is `mothball score + age - (coefficient * build time)`. The target tonnage is `min tonnage + (coefficient * (shipbuilding cap ^ exponent))`. Minimum base tonnage is the base-game param `min_fleet_tonnage_for_scrap`.
-- `taf_scrap_enable`: 1 = Enabled. 
-- `taf_scrap_spread`: Spread scrapping out. If you want to run this on all nations each turn (like stock), set to 0.
-- `taf_scrap_hysteresis`: In order to not scrap every turn, the AI will only scrap when its fleet tonnage is greater than the scrap target _plus_ this. Once scrapping, it will scrap down to the scrap target, however.
-- `taf_scrap_buildTimeCoeff`: More expensive/longer to build ships are deprioritized.
-- `taf_scrap_mothballScoreAddYears`: The score to add when a ship is mothballed.
-- `taf_scrap_capacityCoeff`: The coefficient to (shipbuilding ^ exponent).
-- `taf_scrap_capacityExponent`: An exponent to shipbuilding capacity. This is multiplied by the coefficient to get the scrap target tonnage.
+Replaces the old behavior of ending the game once you pass 1940.
+- `taf_campaign_end_retirement_promt_every_x_months`: Ask the player if they want to retire every x number of turns/months. Recommended that it be a divisor or divisable by 12 (ex: 6, 12, 24, 60. Not: 5, 21, 43).
+- `taf_campaign_end_retirement_date`: The first year to ask the player if they want to retire. Separate from the `campaign_max_year` param.
 
-### Crew Pool Changes
+### Bailout Event
 
-Increase crew pool with non-home population.
-- `taf_crew_pool_colony_pop_ratio`: This portion of non-home population will be added to home population when calculation base crew pool and per-turn crew pool income for a nation.
+TaF recreates the player Bailout Event. 
+- `taf_bailout_event_number`: Set the event number to reference from `events.csv`. The default should work without changes to the file.
 
 ### Improved Peace Checks
 
@@ -170,31 +179,31 @@ The hardcoded values in conquest events are tunable now. These will likely chang
 - `taf_conquest_event_add_chance`: Added to the chance for non-land rebellions.
 - `taf_conquest_event_kill_factor`: The extent to which soldier kill ratio influences conquest chance.
 
+### Crew Pool Changes
+
+Increase crew pool with non-home population.
+- `taf_crew_pool_colony_pop_ratio`: This portion of non-home population will be added to home population when calculation base crew pool and per-turn crew pool income for a nation.
+
 ### Fleet Tension
 
 Changes to this feature are planned.
 - `taf_disable_fleet_tension`: Disables the tension created from fleets sailing nearby other nation's provinces. The player had little control over the resulting relations changes, and the AI would quickly spiral into endless wars.
 
-### "Moving Ships" Game Freeze
+### Medium/Minor Nation Land Invasions
 
-A rudimentary fix for the game freeze. A better fix was found by Crux10086. I'm working on getting it incorporated into TaF. 
+Disables the feature introduced in 1.7.0.0 that allows medium and minor nations to invaide other nations when at war. 
 - `taf_disable_minor_and_medium_nation_land_invasions`: Disables all minor and medium nation invasion logic.
 
-### Retirement Event
+### Improved Scrap Logic
 
-Replaces the old behavior of ending the game once you pass 1940.
-- `taf_campaign_end_retirement_promt_every_x_months`: Ask the player if they want to retire every x number of turns/months. Recommended that it be a divisor or divisable by 12 (ex: 6, 12, 24, 60. Not: 5, 21, 43).
-- `taf_campaign_end_retirement_date`: The first year to ask the player if they want to retire. Separate from the `campaign_max_year` param.
-
-### Map overriding
-
-TaF required additional internal logic to override map features.
-- `taf_override_map`: Enable overrides for `ports.csv`, `provinces.csv`, `areas.csv`, and `canals.csv`.
-
-### Improved Alliance Mechanics
-
-When a nation A goes to war against a nation B, all A's allies declare war on B and B's allies immediately, and all B's allies declare war on A and A's allies immediately. If any nation is an ally of both A and B, it breaks its alliance with both and gets neutral relations with both.
-- `taf_alliance_changes`: Set to 1 to enable.
+The AI fleet scrapping behavior is optionally completely replaced. Now the AI will scrap ships based on their scrap score, which is `mothball score + age - (coefficient * build time)`. The target tonnage is `min tonnage + (coefficient * (shipbuilding cap ^ exponent))`. Minimum base tonnage is the base-game param `min_fleet_tonnage_for_scrap`.
+- `taf_scrap_enable`: 1 = Enabled. 
+- `taf_scrap_spread`: Spread scrapping out. If you want to run this on all nations each turn (like stock), set to 0.
+- `taf_scrap_hysteresis`: In order to not scrap every turn, the AI will only scrap when its fleet tonnage is greater than the scrap target _plus_ this. Once scrapping, it will scrap down to the scrap target, however.
+- `taf_scrap_buildTimeCoeff`: More expensive/longer to build ships are deprioritized.
+- `taf_scrap_mothballScoreAddYears`: The score to add when a ship is mothballed.
+- `taf_scrap_capacityCoeff`: The coefficient to (shipbuilding ^ exponent).
+- `taf_scrap_capacityExponent`: An exponent to shipbuilding capacity. This is multiplied by the coefficient to get the scrap target tonnage.
 
 ### Mine Controls
 
@@ -235,8 +244,3 @@ Many computers can handle additional time acceleration in battle. Especially use
 Thanks to Crux10086, TAF now restores deck hits. Previously, deck hits had a fixed hit chance, roughly equal to belt hit chance. Deck hit chance now varies with distance and gun mark. See the [Desmos Deck Hit Ratio Calculator](https://www.desmos.com/calculator/f5moibhemz) for the specifics.
 - `taf_shell_deck_hit_percent_min`: The minimum deck area percent. 0 means no deck area, 1 means the normal (base game) deck area.
 - `taf_shell_deck_hit_percent_max`: The maximum deck area percent. 0 means no deck area, 1 means the normal (base game) deck area.
-
-### Caliber Length Modifier Logic
-
-This replaces the existing `caliber_length_modifier_X` multiplier with direct-designation. This means you can use the actual desired caliber values rather than manipulating an arbitrary multiplier.
-- `taf_guns_direct_assign_caliber_length_modifier`: Set to 1 to enable the new behavior.
