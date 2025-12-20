@@ -5,19 +5,6 @@
 List of modifiable files and what they do.
 
 # CSV Files
-## New .csv files
-### accuraciesEx.csv
-Provides the values for various accuracy modifiers 
-### flags.csv
-Defines the parameters of any new flag added to the game
-### [genarmordata.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/genarmordata.csv)
-Provides basic armor rules for AI shipbuilding
-### [mounts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/mounts.csv)
-Modifies mounting point data for each part
-### predefinedDesignsData.csv
-Defines various rules and parameters when using more than one Predefined Designs file
-### sprites.csv
-Defines the use of any new sprite added to the game
 ## Vanilla .csv files
 ### accuracies.csv
 Provides the values for various accuracy modifiers 
@@ -99,6 +86,23 @@ Specifies the name, unlock date, and effects of each unlockable technology in th
 Defines the text associated with each tooltip
 ### torpedoTubes.csv
 Provides all stats for torpedo tubes
+## New .csv files
+### accuraciesEx.csv
+Provides the values for various accuracy modifiers
+### batchShipGeneratorConfig.csv
+Sets various parameters for using the batch ship generator to create designs
+### flags.csv
+Defines the parameters of any new flag added to the game
+### [genarmordata.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/genarmordata.csv)
+Provides basic armor rules for AI shipbuilding
+### [mounts.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/mounts.csv)
+Modifies mounting point data for each part
+### params_override.csv
+Contains every new parameter added by TAF, otherwise functions identical to params.csv
+### predefinedDesignsData.csv
+Defines various rules and parameters when using more than one Predefined Designs file
+### sprites.csv
+Defines the use of any new sprite added to the game
 # LNG
 All text is written here, and is pulled from here based on the identifier at the beginning of the string
 ### Patching
