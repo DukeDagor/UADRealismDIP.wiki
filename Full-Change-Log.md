@@ -9,6 +9,33 @@ This is a list of changes made to TaF by version. Split between Nathan's log and
 The .cfg file was deprecated in favor of using params.csv
 
 # TaF-DIP (Duke Dagor)
+* 3.20.2
+  - `accuraciesEx.csv` no longer supports modifying the gun mark accuracy modifiers.
+  - The gun mark accuracy modifiers in `accuracies.csv` have all been disabled. The internal logic started misbehaving after fixes were made to `accuraciesEx.csv`.
+  - Torpedo randomization is now only positive (Issue #4) .
+  - The Set Crew button for crew count and mothballing now works when multiple ships are selected.
+  - Add confirmation popup to the Reset button in the settings menu.
+  - Add batch repetition to Batch Ship Generator. The generator will now continue producing designs until all requested designs are made.
+  - Loading screen text is now centered rather than justified.
+  - The battle and constructor camera can now zoom in further and view from higher angles.
+  - Create the [In-Game Testing Environment](https://github.com/DukeDagor/UADRealismDIP/wiki/In%E2%80%90Game-Testing-Environment)
+  - Replace surrendering with scuttling for warships that fall below 50% crew level. This is accompanied by an animation and the sinking of the ship.
+  - Add new params to `shipTypes.csv` to control engine weight/cost.
+  - Minor fixes to confirmation popups.
+  - Fix bug-reporter not being hidden in some cases.
+  - Fix buggy behavior for Delete Ship button.
+  - Fix AI ships locking onto an unreachable ship with their torpedoes.
+  - Add direct fix to the Moving Ships freeze (thank you Crux10086).
+  - Fix broken deck hits (thank you Crux10086).
+  - Fix gun barrel visual bug (thank you Crux10086).
+  - The `accuraciesEx.csv` file now works for all languages and supports localized text for name replacements.
+  - Fix buggy logic for the Fleet window buttons.
+  - Fix camera Q/E rotation keys being too sensitive.
+  - Fix missing localization text for "(ship) has surrendered due to high casualties!"
+  - Fix layout issues in the Politics window.
+  - Other misc fixes.
+  - New [Deck Hit Params](https://github.com/DukeDagor/UADRealismDIP/wiki/New-Params#deck-hits)
+  - New [Caliber Length Behavior Param](https://github.com/DukeDagor/UADRealismDIP/wiki/New-Params#caliber-length-modifier-logic)
 * 3.20.1
   - Hide range text in battle when hovering over it with your mouse
   - Change Shared Designer year selector to text field
