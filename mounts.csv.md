@@ -61,4 +61,4 @@ Unsure.
 
 * If `taf_hot_reload` is set to 1 in params.csv, pressing the F9 key will cause mounts.csv to be reloaded and any changes made to the file will be instantly applied. This works everywhere except for the campaign designer, you will need to exit the designer, hot reload with F9, and re-enter the campaign designer in order for it to work properly there. The file cannot be open while this is happening, or it will fail. 
 
-* Mount sizes scale based off the scale of the parent part, so sometimes a mount will be considered not compatible with a certain gun size even though the file says it should. Be aware of this when making new mounts.
+* Mount sizes scale based off the scale of the parent part, meaning that the minimum and maximum gun calibers are multiplied by the scale of the parent part and truncated to the nearest whole number (Ex. on a part with a max gun caliber of 8" at 0.99 scale, 8 x 0.99 = 7.92 -> 7.00, so the max gun size allowed is actually 7". Conversely, a part with a min gun caliber of 4" at 1.3 scale, 4 x 1.3 = 5.20 -> 5.00, so the min gun size is actually 5"). Be aware of this when making new mounts.
