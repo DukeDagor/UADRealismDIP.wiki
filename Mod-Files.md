@@ -105,4 +105,5 @@ Defines various rules and parameters when using more than one Predefined Designs
 Defines the use of any new sprite added to the game
 # LNG
 All text is written here, and is pulled from here based on the identifier at the beginning of the string
-### Patching
+### [Patching](https://github.com/DukeDagor/UADRealismDIP/wiki/Patching-.lng-Files)
+A description of how .lng files work and how to use them
