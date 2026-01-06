@@ -60,3 +60,5 @@ Unsure.
 * Meshes for Blender can be found [here](https://github.com/DukeDagor/UAD_Assets/tree/main/meshes). To use the file in Blender, open a new file, go to File -> Import -> Wavefront(.obj) and select the mesh you want to view. Note that the name of a mesh does not necessarily match the name used in the Part ID column.
 
 * If `taf_hot_reload` is set to 1 in params.csv, pressing the F9 key will cause mounts.csv to be reloaded and any changes made to the file will be instantly applied. This works everywhere except for the campaign designer, you will need to exit the designer, hot reload with F9, and re-enter the campaign designer in order for it to work properly there. The file cannot be open while this is happening, or it will fail. 
+
+* Mount sizes scale based off the scale of the parent part, so sometimes a mount will be considered not compatible with a certain gun size even though the file says it should. Be aware of this when making new mounts.
