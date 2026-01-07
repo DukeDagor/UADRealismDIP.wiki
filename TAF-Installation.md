@@ -5,10 +5,13 @@ This is a brief, mostly step-by-step guide on how to properly install TAF and th
 ## 1.0 - Install MelonLoader
 MelonLoader is the software used by TAF to make changes to Ultimate Admiral: Dreadnoughts (usually referred to as UAD), installing it is required for it to run properly. An installation guide can be found below.
 
-### 1.1 - Download the installer
+### 1.1 - Have .Net 6.0 installed
+[here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+
+### 1.2 - Download the installer
 The MelonLoader installer can be found on the [MelonLoader Wiki](https://melonwiki.xyz/#/).
 
-### 1.2 - Install MelonLoader
+### 1.3 - Install MelonLoader
 When opening the installer, a list of all compatible games should appear, similar to the image shown below. Select "Ultimate Admiral: Dreadnoughts" and take note of the file directory shown, since it will be important later.
 
 <img width="753" height="1096" alt="image" src="https://github.com/user-attachments/assets/d493acc8-52bd-4ee2-a713-3e1cf0cfd3bc" />
