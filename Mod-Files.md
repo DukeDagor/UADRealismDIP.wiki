@@ -42,7 +42,7 @@ Shows the config version and last update to each file by the developers
 Defines the parameters of each mission in the Naval Academy section
 ### params.csv
 Defines various parameters relating to specific parts of the game
-### partCatagories.csv
+### partCategories.csv
 Defines each type of placeable part and their description
 ### [partModels.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/partModels.csv)
 Specifies the model used for all guns per-country and per-mark, as well as torpedoes per-mark
