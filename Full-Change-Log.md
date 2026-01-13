@@ -9,6 +9,24 @@ This is a list of changes made to TaF by version. Split between Nathan's log and
 The .cfg file was deprecated in favor of using params.csv
 
 # TaF-DIP (Duke Dagor)
+* 3.20.3
+  - Fix taf_peace_check related logic:
+    - Treaties will now properly trigger for 0vp wars and for negative GDP growth after 24 turns.
+    - See wiki for notes on existing params
+  - Added Cylinder visualizer to the IGTE. (wiki article update tbd)
+  - Fix truncation of new deck hit params.
+  - Add cap to floatability (taf_ship_stat_floatability_cap) and endurance (taf_ship_stat_endurance_cap)
+  - Fix BSG timekeeping, log file write errors, and batchShipGeneratorConfig.csv parsing errors.
+  - Add param taf_ai_disable_tech_priorities to disable AI research priorities.
+  - Fix retirement event "you've served for X years" not matching the campaign start date.
+  - Fix indexing error in taf_alliance_changes, and added logging to display alliance actions upon war declaration.
+  - Add new parts.csv and shipTypes.csv param shipgen_clamp(beam_min/max:#; draught_min/max:#; speed_min/max:#) to aid in AI ship generation. This replaces the old ai_beamdraughtlimits param.
+  - Make various additions to the shipgen improvements to aid in reducing tonnage.
+  - Fix camera freezing in campaign after using Hide Popups.
+  - Fix events misfiring when using Hide Popups.
+  - Fix error when upgrading mark while holding a part.
+  - Add param taf_shared_designer_max_year to allow for the shared designer to go beyond 1960.
+  - Add param taf_mounts_disable_hullscale to disable mount scaling based on hull size.
 * 3.20.2
   - `accuraciesEx.csv` no longer supports modifying the gun mark accuracy modifiers.
   - The gun mark accuracy modifiers in `accuracies.csv` have all been disabled. The internal logic started misbehaving after fixes were made to `accuraciesEx.csv`.
