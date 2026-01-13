@@ -87,7 +87,7 @@ Defines the text associated with each tooltip
 ### torpedoTubes.csv
 Provides all stats for torpedo tubes
 ## New .csv files
-### accuraciesEx.csv
+### [accuraciesEx.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/accuraciesEx.csv)
 Provides the values for various accuracy modifiers
 ### batchShipGeneratorConfig.csv
 Sets various parameters for using the batch ship generator to create designs
