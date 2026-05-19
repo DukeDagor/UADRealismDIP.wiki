@@ -50,7 +50,7 @@ Specifies the model used for all guns per-country and per-mark, as well as torpe
 Defines the name, model, stats, and other parameters for every placeable part in the ship designer
 ### [penetration.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/penetration.csv)
 Defines the raw penetration stats of every gun, for both belt and deck armor
-### players.csv
+### [players.csv](https://github.com/DukeDagor/UADRealismDIP/wiki/players.csv)
 Defines the name, type, colour, and other parameters for every country in the campaign
 ### ports.csv
 Defines the name, location, and capacity of every port in the campaign
